@@ -1,50 +1,81 @@
 # Weboff Schwarzwald
 
-**Weboff Schwarzwald** — a dark green forest VS Code / Cursor theme with warm golden-yellow accents. Named after the Schwarzwald (Black Forest), with deep forest backgrounds inspired by the [Weboff](https://weboff.de) brand.
+A dark forest-green color theme for **VS Code**, **Cursor**, and **VSCodium** — warm golden-yellow accents inspired by the Schwarzwald (Black Forest) and the [Weboff](https://weboff.de) brand.
 
-![Weboff Schwarzwald preview](https://raw.githubusercontent.com/weboff-de/weboff-website/main/vscode-theme/weboff-dark/preview.png)
+![Weboff Schwarzwald preview](https://raw.githubusercontent.com/weboff-co/schwarzwald-vscode-theme/main/preview.png)
 
-## Features
+### More previews
 
-- **Dark green forest** editor and sidebar (`#0a100c`, `#060e08`)
-- **Golden-yellow accents** for active elements, cursor, keywords (`#b8952e`, `#d4b84a`, `#c9a227`)
-- **Warm beige strings** and muted comments for comfortable long coding sessions
-- **Semantic highlighting** for TypeScript, JavaScript, and other LSP-backed languages
-- **Terminal palette** harmonized with the UI
+| Editor | Editor + Terminal | Marketplace banner |
+|--------|-------------------|--------------------|
+| ![Editor](https://raw.githubusercontent.com/weboff-co/schwarzwald-vscode-theme/main/preview.png) | ![Terminal](https://raw.githubusercontent.com/weboff-co/schwarzwald-vscode-theme/main/preview-terminal.png) | ![Banner](https://raw.githubusercontent.com/weboff-co/schwarzwald-vscode-theme/main/preview-banner.png) |
 
-## Installation
 
-### From VSIX (local)
+## Why this theme?
+
+- **Easy on the eyes** — deep green backgrounds (`#0a100c`, `#060e08`) instead of pure black
+- **Readable syntax** — warm beige strings, muted italic comments, golden keywords
+- **Consistent UI** — activity bar, tabs, terminal, and git decorations share one palette
+- **Modern tooling** — semantic highlighting for TypeScript, JavaScript, and other LSP languages
+
+
+
+## Install
+
+### VS Code Marketplace
+
+1. Open Extensions (`Cmd+Shift+X` / `Ctrl+Shift+X`)
+2. Search **Weboff Schwarzwald**
+3. Click **Install**
+
+Or from the command line:
 
 ```bash
-cursor --install-extension weboff-schwarzwald-1.0.0.vsix
-# or
-code --install-extension weboff-schwarzwald-1.0.0.vsix
+code --install-extension weboff.weboff-schwarzwald
+cursor --install-extension weboff.weboff-schwarzwald
 ```
 
-### From Marketplace (after publish)
+Reload the window: **Developer: Reload Window**.
 
-Search **Weboff Schwarzwald** in Extensions (`Cmd+Shift+X`) and click Install.
 
-## Usage
 
-1. Open Command Palette (`Cmd+Shift+P`)
-2. Run **Preferences: Color Theme**
+## Activate
+
+1. `Cmd+Shift+P` / `Ctrl+Shift+P`
+2. **Preferences: Color Theme**
 3. Select **Weboff Schwarzwald**
 
-## Palette
+Optional — set as default in `settings.json`:
 
-| Role | Color |
-|------|-------|
-| Background | `#0a100c` |
-| Status bar | `#060e08` |
-| Foreground | `#d8d2c4` |
-| Accent gold | `#b8952e` |
-| Accent yellow | `#d4b84a` |
-| Strings | `#c9b896` |
-| Keywords | `#d4b84a` |
-| Functions | `#e8c85a` |
+```json
+{
+  "workbench.colorTheme": "Weboff Schwarzwald",
+  "workbench.preferredDarkColorTheme": "Weboff Schwarzwald"
+}
+```
+
+
+
+## Color palette
+
+
+| Role          | Hex       | Usage                             |
+| ------------- | --------- | --------------------------------- |
+| Background    | `#0a100c` | Editor, sidebar, panels           |
+| Status bar    | `#060e08` | Title bar, status bar, terminal   |
+| Foreground    | `#d8d2c4` | Default text                      |
+| Accent gold   | `#b8952e` | Active borders, badges, selection |
+| Accent yellow | `#d4b84a` | Keywords, cursor, links           |
+| Strings       | `#c9b896` | String literals                   |
+| Functions     | `#e8c85a` | Function names                    |
+| Comments      | `#5a6358` | Comments (italic)                 |
+| Error         | `#e07070` | Errors, deleted git files         |
+
+
+## Author
+
+[Weboff](https://weboff.de) · Germany
 
 ## License
 
-MIT — Ilias Martis / Weboff
+[MIT](./LICENSE)
