@@ -1,0 +1,48 @@
+{
+  "name": "weboff-schwarzwald",
+  "displayName": "Weboff Schwarzwald",
+  "description": "Weboff Schwarzwald — dark green forest theme with warm golden-yellow accents, inspired by the Black Forest and the Weboff brand.",
+  "version": "1.0.0",
+  "publisher": "weboff",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0a100c",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weboff-co/schwarzwald-vscode-theme"
+  },
+  "homepage": "https://weboff.de",
+  "bugs": {
+    "url": "https://github.com/weboff-co/schwarzwald-vscode-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "theme",
+    "weboff",
+    "forest",
+    "green",
+    "gold",
+    "yellow",
+    "minimal",
+    "schwarzwald",
+    "black forest"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Weboff Schwarzwald",
+        "uiTheme": "vs-dark",
+        "path": "./themes/weboff-schwarzwald-color-theme.json"
+      }
+    ]
+  }
+}
